@@ -15,6 +15,8 @@
 
  +nuevos devtools para testear sistema de notificaciones
 
-### PROBLEMAS (?)
- hay una ambiguedad con las "cantidades disponibles". cuando pones un numero no se sabe si ese numero se cuenta en la unidad de medida de la dosis. en el caso de 1 tableta de dosis restaria 1 de la cantidad, que esta bien, pero cuando se traga de mg tambien se resta 1 de la cantidad, aunque tenga que ser 20mg o mas. hay que decidirnos que hace este apartado. por favor adjuntar solucion o fix en el nuevo readme [!]
+### PARA HACER/PROBLEMAS
+ hay una ambiguedad con las "cantidades disponibles". cuando pones un numero no se sabe si ese numero se cuenta en la unidad de medida de la dosis. en el caso de 1 tableta de dosis restaria 1 de la cantidad, que esta bien, pero cuando se traga de mg tambien se resta 1 de la cantidad, aunque tenga que ser 20mg o mas. hay que decidirnos que hace este apartado. por favor adjuntar solucion o fix en el nuevo readme
+
+ mejorar interfaz para que tenga estetica de aplicacion de telefono y no parezca tan rudimentaria
  
