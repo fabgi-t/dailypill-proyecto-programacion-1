@@ -1,6 +1,10 @@
 # dailypill-proyecto-programacion-1
 
 ## DailyPill v2.1
+
+### IMPORTANTE
+ dailypill 2.1 crea un archivo .json que guarda los datos del usuario, cada vez que se haga un commit >>PROCURAR<< borrarlo!!
+
  +mejorada la interfaz para registrar medicamentos, evitando ambiguedades con un sistema mucho mas directo y dinamico
 
  +nuevos simbolos
